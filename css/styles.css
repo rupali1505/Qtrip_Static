@@ -19,4 +19,32 @@
     padding: 16px;
     border-radius: 8px;
     border:none;
+    margin: 0 auto;
+}
+
+.tile{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.tile-text{
+position: absolute;
+text-transform: uppercase;
+z-index: 1;
+letter-spacing: 2px;
+color: white;
+}
+
+.tile img{
+    height: 290px;
+    width: 100%;
+    border: 8px;
+    border-radius: 8px;
+}
+
+.tile img:hover{
+    transform: scale(1.1);
+    filter: brightness(50%);
+    transition: 0.2s all;
 }
