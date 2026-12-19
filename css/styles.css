@@ -44,7 +44,7 @@ body {
 }
 
 .tile img {
-  height: 290px;
+  height: 360px;
   width: 100%;
   border: 8px;
   border-radius: 8px;
@@ -56,34 +56,67 @@ body {
   transition: 0.2s all;
 }
 
-.adventure-grid a{
- text-decoration: none;
+.adventure-grid a {
+  text-decoration: none;
 }
-.adventure-card{
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    height: 320px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    margin-top: 10px;
-}
-
-.adventure-card img{
-    height: 280px;
-    width: 100%;
-    border-top-left-radius: 8px;
-     border-top-right-radius: 8px;
+.adventure-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 320px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 10px;
 }
 
-.adventure-card img:hover{
-filter: brightness(30%);
+.adventure-card img {
+  height: 280px;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  overflow: hidden;
 }
 
-.adventure-card-text{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: black;
+.adventure-card img:hover {
+  filter: brightness(30%);
 }
 
+.adventure-detail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.resort {
+  border: 1px solid rgb(245, 241, 241);
+  padding: 10px 10px;
+}
+
+.soldout-container {
+  border: 1px solid rgb(245, 241, 241);
+  padding: 10px 10px;
+  height: 150px;
+}
+
+.resort-img {
+    grid-column: span 4;
+}
+
+.side-images {
+    display: none;
+}
+
+
+@media (min-width: 768px) {
+    .resort-img {
+        grid-column: span 3;
+    }
+
+    .side-images {
+        grid-column: span 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
